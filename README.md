@@ -20,7 +20,7 @@ src/stylization/
     metrics.py    loss terms and image-quality measures
     train.py      training script
     stylize.py    command-line tool that stylizes one image pair
-tests/smoke_test.py   builds the network with random weights and checks shapes and gradients
+test/smoke_test.py   builds the network with random weights and checks shapes and gradients
 requirements.txt
 LICENSE
 ```
